@@ -1,0 +1,44 @@
+{
+  "posts": [
+    {
+      "id": "bba8",
+      "title": "Introduction to React",
+      "content": "React is a JavaScript library developed by Facebook for building fast and\ninteractive user interfaces. It uses a component-based architecture, making\ncode reusable and easy to maintain. React applications are widely used in\nmodern web development.\n"
+    },
+    {
+      "id": "57e6",
+      "title": "Introduction to React Framework",
+      "content": "React is a powerful JavaScript library used to build scalable and maintainable\nuser interfaces. Its virtual DOM improves performance, and its component-based\ndesign helps developers manage large applications efficiently.\n"
+    },
+    {
+      "id": "c54a",
+      "title": "Benefits of Component-Based Architecture",
+      "content": "Component-based architecture allows developers to break down the user interface\ninto independent, reusable pieces. This improves code readability, maintenance,\nand scalability in large applications.\n"
+    },
+    {
+      "id": "7e7c",
+      "title": "React vs Traditional JavaScript",
+      "content": "Traditional JavaScript manipulates the DOM directly, which can be slow for large\napplications. React uses a virtual DOM to optimize updates and improve\nperformance, making it ideal for modern web apps.\n"
+    },
+    {
+      "id": "cb46",
+      "title": "Understanding React Components",
+      "content": "React components are the building blocks of a React application. Each component represents a reusable piece of the user interface. Components can be either functional or class-based, though modern React applications primarily use functional components with hooks.\n\nBy breaking the UI into smaller components, developers can manage complex interfaces more efficiently. This approach improves code reusability, maintainability, and readability across large applications."
+    },
+    {
+      "id": "d844",
+      "title": "State and Props in React Explained",
+      "content": "State and props are two fundamental concepts in React. Props are used to pass data from a parent component to a child component, while state is used to manage data that can change over time within a component.\n\nState allows React applications to be dynamic and interactive. When state changes, React automatically re-renders the component to reflect the updated data, ensuring a responsive user experience."
+    },
+    {
+      "id": "345e",
+      "title": "Why React Is Popular in Modern Web Development",
+      "content": "React has gained widespread popularity due to its component-based architecture and efficient rendering through the virtual DOM. It enables developers to build fast, scalable, and user-friendly applications.\n\nLarge companies such as Facebook, Netflix, and Airbnb use React in production, which demonstrates its reliability and performance. React also has a strong developer community and a rich ecosystem of libraries."
+    },
+    {
+      "id": "8a48",
+      "title": "Introduction to React Hooks",
+      "content": "React Hooks allow developers to use state and lifecycle features inside functional components. Common hooks include useState, useEffect, and useContext.\n\nHooks simplify component logic by reducing the need for class components. They make code easier to understand and reuse, especially when building complex applications."
+    }
+  ]
+}
